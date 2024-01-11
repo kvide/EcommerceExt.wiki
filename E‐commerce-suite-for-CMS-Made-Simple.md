@@ -1,4 +1,3 @@
-# E-commerce suite for CMS Made Simple
 
 Modules:
 * [EcommerceExt](../../EcommerceExt) (this repository)
