@@ -10,7 +10,6 @@
 | ::start_tab()                  | StartTab()        |                                |  ~~{xt_tabcontent_end}~~&nbsp;*   |                |
 | ::end_tab()                    | EndTab()          |                                |                                   |                |
 | ::end_tab_content()            | EndTabContent()   |                                |  ~~{xt_end_tabs}~~&nbsp;*         | {tab_end}      |
-|                                |                   |                                |                                   |                |
-| ::set_current_tab()            | SetCurrentTab()   |                                |                                   |                |
+|                                |                   |                                |                                   | {form_end}     |
 
 [*] Deprecated
