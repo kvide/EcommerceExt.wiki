@@ -13,4 +13,4 @@
 |                                |                   |                           |                              |                |
 | ::set_current_tab()            | SetCurrentTab()   |                           |                              |                |
 
-[*] Depricated
+[*] Deprecated
